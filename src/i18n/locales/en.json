@@ -1,0 +1,59 @@
+{
+  "language": {
+    "label": "Language",
+    "option": "Switch language to {{language}}",
+    "de": "German",
+    "en": "English"
+  },
+  "metadata": {
+    "title": "{{brand}} — Shaping outdoor spaces | Concept preview",
+    "description": "Concept preview for paving solutions and outdoor space design. More content is in preparation."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content"
+  },
+  "navigation": {
+    "primaryLabel": "Primary navigation",
+    "products": "Products",
+    "applications": "Applications",
+    "projects": "Projects",
+    "about": "About us",
+    "contact": "Contact"
+  },
+  "header": {
+    "menu": "Menu",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "contactCta": "Get in touch"
+  },
+  "hero": {
+    "eyebrow": "Great spaces start from the ground up.",
+    "headline": "Paving the spaces that matter.",
+    "description": "High-quality paving solutions for residential, commercial and public outdoor spaces.",
+    "primaryCta": "Explore products",
+    "secondaryCta": "Get in touch",
+    "imageAlt": "Illustrative view of a planted courtyard with light-gray concrete paving and contemporary architecture.",
+    "imageCaption": "Concept visualization · AI-generated"
+  },
+  "home": {
+    "sections": {
+      "products": "Product information is being prepared for a later phase.",
+      "applications": "Application areas will be presented here after the content is agreed.",
+      "projects": "Project content will be added here after approval.",
+      "about": "Company information is pending and will be added later.",
+      "contact": "Contact options will be added once the details are confirmed."
+    }
+  },
+  "footer": {
+    "description": "Preliminary website for paving and outdoor surfaces.",
+    "navigationLabel": "Footer navigation",
+    "explore": "Explore",
+    "contactLink": "Go to contact section",
+    "copyright": "© {{year}} {{brand}}. Preliminary website.",
+    "legalNotice": "Legal notice",
+    "privacyPolicy": "Privacy policy",
+    "legalPending": "Preview: The full legal notice will be provided and legally reviewed before public release.",
+    "privacyPending": "Preview: Full privacy information will be provided and legally reviewed before public release."
+  }
+}

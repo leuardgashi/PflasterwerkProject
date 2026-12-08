@@ -2,7 +2,7 @@
 
 ## Principles and current controls
 
-Assume browser code and external content are untrusted. Phase 01 uses React text escaping and static local content. It contains no form, analytics, tracking, cookies, external scripts, persistence, or personal-data collection. The Vite development server keeps its default host behavior; no external bind, wildcard allowed hosts, or proxy was added.
+Assume browser code and external content are untrusted. The Phase 04A hero uses React text escaping, bundled translations, static fragment links, and local raster assets. The app contains no form, analytics, tracking, cookies, external scripts, or personal-data collection. Only the non-sensitive selected language is persisted locally. The Vite development server keeps its default host behavior; no external bind, wildcard allowed hosts, or proxy was added.
 
 ## Secrets and dependencies
 
@@ -10,7 +10,11 @@ All `VITE_` variables and config values are public in built assets. Store no pri
 
 ## XSS and data protection
 
-Keep React's default escaping. Do not use `dangerouslySetInnerHTML`, `eval`, the `Function` constructor, or unreviewed third-party scripts. Treat future CMS and API content as untrusted; validate and encode it in its output context. Avoid direct DOM insertion. Do not store sensitive data in localStorage or sessionStorage or log it. A future non-sensitive language preference may be stored locally.
+Keep React's default escaping. Translations are bundled plain strings; React renders them as text, including interpolated values. Do not use translation HTML features, `dangerouslySetInnerHTML`, `eval`, the `Function` constructor, or unreviewed third-party scripts. Treat future CMS and API content as untrusted; validate and encode it in its output context. Direct DOM changes are limited to the document language and metadata. Do not store sensitive data in localStorage or sessionStorage or log it. The only stored value is `pflasterwerk.language`, validated against `siteConfig.supportedLanguages`; read/write failures do not stop rendering.
+
+Manrope is a local WOFF2 asset sourced from `@fontsource-variable/manrope` 5.3.2 (SIL OFL 1.1; see [license](licenses/MANROPE-OFL.txt)). No runtime font CDN or executable asset is used. Review new font sources and licenses before adding them.
+
+The hero photograph is an AI-generated concept stored as local JPEG files. [Its asset record](../src/assets/images/README.md) identifies origin, sizes, illustrative status, and unresolved publication-rights review. Future external photos must have documented reuse rights and be checked before bundling; prefer standard raster formats. Do not embed third-party image hosts or unreviewed SVG files. The current image does not depict verified client work.
 
 Any future inquiry interface needs clear privacy information, minimal collection, transport security, server-side validation, rate limiting/abuse controls, retention rules, and secure handling of submissions. Client-side validation is for user experience only.
 
@@ -25,8 +29,8 @@ These must be set and tested at the hosting platform, reverse proxy, or server. 
 - `Permissions-Policy`: disable unneeded browser capabilities such as camera, microphone, and geolocation.
 - Prevent unauthorized embedding with CSP `frame-ancestors 'none'`; use `X-Frame-Options: DENY` as a legacy fallback if suitable.
 
-The CSP example is a starting point, not a deployed policy. Browser support and final asset behavior must be verified at release.
+The CSP example is a starting point, not a deployed policy. The local font asset requires a compatible `font-src 'self'` directive in the eventual policy. Browser support and final asset behavior must be verified at release. The preview's `noindex, nofollow` directive reduces indexing but does not provide confidentiality or access control; review it before production release.
 
 ## Verification status and limits
 
-The app is frontend-only; it cannot protect server data or replace legal/privacy review. On 2026-12-08, `npm audit --audit-level=low` reported zero vulnerabilities; `npm ci`, lint, build, and two tests passed. The shell rendered in a local Chrome check. Rerun these checks after dependency or deployment changes. Production headers remain unverified until a host is configured.
+The navigation config contains only fixed local fragments; it does not accept untrusted destinations or manipulate browser history. Legal and privacy disclosures are explicitly provisional and do not constitute reviewed legal content. The app is frontend-only; it cannot protect server data or replace legal/privacy review. On 2026-12-08, Phase 02 `npm ci`, lint, build, and all 12 tests passed. Phase 03's direct audit request could not reach the registry in the sandbox; a network-enabled retry reported zero vulnerabilities. Phase 04A's `npm audit --audit-level=low` also reported zero vulnerabilities. Rerun these checks after dependency or deployment changes. Production headers remain unverified until a host is configured.

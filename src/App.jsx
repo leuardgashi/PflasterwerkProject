@@ -1,10 +1,7 @@
-import { siteConfig } from './config/site.js'
+import './i18n/index.js'
+import { MainLayout } from './layouts/MainLayout.jsx'
+import { HomePage } from './pages/home/HomePage.jsx'
 
 export default function App() {
-  return (
-    <main className="app-shell">
-      <h1>{siteConfig.brandName}</h1>
-      <p>Projekt in Vorbereitung.</p>
-    </main>
-  )
+  return <MainLayout><HomePage /></MainLayout>
 }

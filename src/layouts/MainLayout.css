@@ -1,0 +1,25 @@
+.site-shell {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-main { flex: 1; min-width: 0; }
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: var(--space-3);
+  left: var(--gutter);
+  transform: translateY(-160%);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-surface);
+  font-weight: 700;
+}
+
+.skip-link:focus { transform: translateY(0); }
+
+#main-content,
+.section[id] { scroll-margin-top: calc(var(--header-offset) + var(--space-4)); }

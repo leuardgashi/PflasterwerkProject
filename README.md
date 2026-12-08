@@ -1,10 +1,10 @@
 # PFLASTERWERK web
 
-Frontend foundation for a future German concrete paving and outdoor surfaces website. PFLASTERWERK is a temporary name; the company's identity and business model have not been supplied.
+Frontend foundation for a future German concrete paving and outdoor surfaces website. PFLASTERWERK is a temporary name; the company's identity and business model have not been supplied. The current screen is a Phase 04A homepage concept with a finished hero and temporary lower section targets, not an approved public website.
 
 ## Stack and prerequisites
 
-React 19, JavaScript/JSX, Vite 8, modern CSS, npm, and ESLint. Use Node.js 20.19+ or 22.12+ as required by Vite 8, and npm with the provided `package-lock.json`.
+React 19, JavaScript/JSX, Vite 8, CSS, i18next/react-i18next, Vitest, npm, and ESLint. Use Node.js 20.19+ or 22.12+ as required by Vite 8, and npm with the provided `package-lock.json`.
 
 ## Local development
 
@@ -16,12 +16,13 @@ npm run dev
 npm run lint
 npm run build
 npm run test
+npm audit --audit-level=low
 ```
 
 `npm run preview` serves a local preview of the built assets. Neither the dev server nor the preview command supplies production security headers.
 
 ## Structure and status
 
-`src/App.jsx` is the minimal app composition, `src/config/site.js` holds public site settings, and `src/styles/global.css` provides baseline CSS. Additional areas are created when their first real feature is implemented. There is no routing, data collection, or backend integration.
+`src/App.jsx` composes `MainLayout` and `HomePage`. `src/features/hero/` owns the bilingual editorial hero, two native anchor actions, and its local conceptual image. The five lower sections remain labeled navigation placeholders. The sticky header has desktop links and an accessible mobile disclosure; both, the footer, and the section targets use `src/config/navigation.js`. Native fragment links navigate within the page. The footer uses native legal disclosures containing clearly marked preview notices. `src/styles/` contains tokens and global typography; `src/shared/components/ui/` contains foundational components; `src/i18n/` contains bundled German/English dictionaries, language preference handling, and metadata updates. `src/config/site.js` remains the public settings source. German is the default, while an explicitly selected valid language is stored under `pflasterwerk.language`. There is no routing, data collection, or backend integration.
 
-Current phase: **01 — Foundation, Architecture & Security**. See [project scope](docs/PROJECT.md), [architecture](docs/ARCHITECTURE.md), [security](docs/SECURITY.md), and [roadmap](docs/ROADMAP.md). Future contributors should read [AGENTS.md](AGENTS.md).
+Current stage: **04A — Homepage Foundation & Hero Experience**. The hero image is an AI-generated illustration and is visibly labeled as such; [the image record](src/assets/images/README.md) documents its source, sizes, and release review. The Phase 02 design system preview source was removed after its shared components and tokens were retained. See [design system](docs/DESIGN_SYSTEM.md), [project scope](docs/PROJECT.md), [architecture](docs/ARCHITECTURE.md), [security](docs/SECURITY.md), and [roadmap](docs/ROADMAP.md). Future contributors should read [AGENTS.md](AGENTS.md).

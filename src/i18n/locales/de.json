@@ -1,0 +1,59 @@
+{
+  "language": {
+    "label": "Sprache",
+    "option": "Sprache zu {{language}} wechseln",
+    "de": "Deutsch",
+    "en": "Englisch"
+  },
+  "metadata": {
+    "title": "{{brand}} — Außenräume gestalten | Konzeptvorschau",
+    "description": "Konzeptvorschau für Pflasterlösungen und die Gestaltung von Außenräumen. Weitere Inhalte sind in Vorbereitung."
+  },
+  "accessibility": {
+    "skipToContent": "Zum Inhalt springen"
+  },
+  "navigation": {
+    "primaryLabel": "Hauptnavigation",
+    "products": "Produkte",
+    "applications": "Anwendungen",
+    "projects": "Projekte",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "header": {
+    "menu": "Menü",
+    "close": "Schließen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "contactCta": "Kontakt aufnehmen"
+  },
+  "hero": {
+    "eyebrow": "Gestaltung beginnt am Boden.",
+    "headline": "Steine, die Räume gestalten.",
+    "description": "Hochwertige Pflasterlösungen für private, gewerbliche und öffentliche Außenbereiche.",
+    "primaryCta": "Produkte entdecken",
+    "secondaryCta": "Kontakt aufnehmen",
+    "imageAlt": "Illustrative Ansicht eines begrünten Innenhofs mit hellgrauen Betonpflastersteinen und moderner Architektur.",
+    "imageCaption": "Konzeptvisualisierung · KI-generiert"
+  },
+  "home": {
+    "sections": {
+      "products": "Die Produktinformationen werden für die nächste Ausbaustufe vorbereitet.",
+      "applications": "Anwendungsbereiche werden hier nach inhaltlicher Abstimmung vorgestellt.",
+      "projects": "Projektinhalte werden hier nach Freigabe ergänzt.",
+      "about": "Angaben zum Unternehmen stehen noch aus und werden später ergänzt.",
+      "contact": "Kontaktmöglichkeiten werden ergänzt, sobald die Angaben bestätigt sind."
+    }
+  },
+  "footer": {
+    "description": "Vorläufiger Webauftritt für Pflaster- und Außenflächen.",
+    "navigationLabel": "Footernavigation",
+    "explore": "Entdecken",
+    "contactLink": "Zum Kontaktbereich",
+    "copyright": "© {{year}} {{brand}}. Vorläufiger Webauftritt.",
+    "legalNotice": "Impressum",
+    "privacyPolicy": "Datenschutz",
+    "legalPending": "Vorschau: Das vollständige Impressum wird vor der öffentlichen Veröffentlichung bereitgestellt und rechtlich geprüft.",
+    "privacyPending": "Vorschau: Die vollständigen Datenschutzhinweise werden vor der öffentlichen Veröffentlichung bereitgestellt und rechtlich geprüft."
+  }
+}

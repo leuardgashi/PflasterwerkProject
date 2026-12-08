@@ -1,27 +1,40 @@
 # Architecture
 
-## Approach and current structure
+## Structure and boundaries
 
-Use feature-based modules with simple React composition and explicit imports. Create a directory only when it has working code. Phase 01 contains `src/App.jsx` (application composition), `src/config/site.js` (public settings), `src/styles/global.css` (global CSS), and `src/main.jsx` (React entry). The shell has no feature module yet.
+Use simple React composition and explicit relative imports. App composes the page and shared layout; page sections use shared UI and static public config. Shared modules must not import page or business feature modules. Config does not import presentation. Avoid cycles and directories without working code.
 
-Future areas: `app/` for providers and routing, `pages/` for page composition, `layouts/` for reusable layouts, `features/` for business functionality, `shared/` for reusable UI/hooks/utilities/validation, `services/` for external integrations, and `i18n/` for translations. These are responsibilities, not required empty folders.
+- `src/App.jsx`: imports the single i18n instance, then composes MainLayout and HomePage.
+- `src/layouts/MainLayout.jsx`: one main landmark, shared Header and Footer, and full-height flex shell.
+- `src/layouts/Header/`: skip link, sticky wordmark, desktop links, contact action, LanguageSwitcher, and local mobile disclosure state.
+- `src/layouts/Footer/`: navigation, contact link, copyright, and native legal preview disclosures.
+- `src/pages/home/`: composes HeroSection and five translated, temporary section targets.
+- `src/features/hero/`: hero-specific markup, responsive styling, and local image imports; no shared component imports the feature.
+- `src/assets/images/`: local responsive image variants and their source/use record.
+- `src/config/navigation.js`: stable IDs, fixed fragment URLs, and translation keys shared by header, page, and footer.
+- `src/config/site.js`: public brand and supported/default languages.
+- `src/shared/components/ui/`: business-independent Button, Container, Section, SectionHeading, and LanguageSwitcher.
+- `src/styles/`: tokens, local font, reset, typography, focus, and reduced-motion defaults.
+- `src/i18n/`: bundled dictionaries, preference handling, metadata sync, and one i18next instance.
 
-## Dependencies and component conventions
+Future providers, routing, other business features, and services remain deferred until a concrete use. Header and Footer do not depend on HomePage or HeroSection. HeroSection owns the one page H1 and uses static fragment destinations from navigation config. CSS custom properties and adjacent component styles own visual values. Container uses fluid gutters and a maximum width. The image is imported through Vite from `src/assets/images/`, allowing hashed production files; its 800px and 1600px JPEG variants are selected by native `srcSet`/`sizes`. The asset record lives beside the images.
 
-- App composes pages and global providers; pages compose layouts and features.
-- Features can import shared modules, public config, and appropriate services. Shared modules cannot import features; config cannot import UI. Keep dependencies acyclic.
-- Keep business rules in their feature and external I/O in services when introduced. Avoid generic repositories or dependency injection without a real use case.
-- Use PascalCase components, camelCase functions and variables, `use` hooks, focused functional components, and composition. Prefer named exports for reusable modules.
-- Use explicit relative imports for now; add an alias only when it improves a larger module graph and tooling supports it consistently.
+## Navigation and responsive state
 
-## Styling, state, and configuration
+Native fragments provide navigation, direct URLs, and browser history without a router, scroll listener, or history manipulation. Every configured fragment has a unique section ID. The sticky header uses CSS positioning and sections use `scroll-margin-top` so headings remain visible. Smooth scrolling respects reduced-motion preferences.
 
-Global CSS contains only resets and browser-wide defaults. Feature and component CSS should remain close to their owner as the UI grows. A custom design system is Phase 02 work. Keep state local until shared state is demonstrated; no global state library is needed now.
+The header switches to mobile presentation below 75rem based on navigation fit. Header owns its disclosure state. Closed links are in a hidden native element and cannot receive focus. Selecting a link or the skip link closes it; Escape closes it and returns focus to the toggle. Media-query, window resize, and root ResizeObserver changes reset the open state on desktop. There is no overlay, focus trap, or scroll lock.
 
-`siteConfig` holds replaceable public values. Its values ship with the browser build and cannot hold secrets. The HTML language and title are static Phase 01 defaults and must be synchronized when later localization and branding are implemented.
+The Phase 02 design system preview source and demo translations were removed from runtime. Its reusable components, tokens, tests, and design reference remain. There is no public preview route or production import.
 
-## Internationalization and integrations
+## Internationalization
 
-German (`de`) is the default and English (`en`) is supported. In Phase 02, put locale dictionaries under `src/i18n/` and use stable, descriptive keys grouped by feature (for example `home.intro.title`). Do not hardcode future business copy in JSX. Decide translation library, fallback behavior, document language updates, and language persistence during Phase 02.
+`src/i18n/index.js` initializes one i18next instance with react-i18next and locally bundled `de.json`/`en.json` before React renders. `siteConfig` is authoritative for supported and default languages; German is the first-visit default and fallback. No browser-language detection or network fetch is used.
 
-Future services should isolate network requests from components, handle failures explicitly, and never trust returned content. Add server-side validation and access controls before connecting forms or CMS data.
+`languagePreference.js` reads only `pflasterwerk.language` from localStorage, validates it, and handles storage exceptions. Only an explicit selection writes the preference. LanguageSwitcher calls `changeSiteLanguage` without reloading. The i18next `languageChanged` listener updates `html[lang]`, the document title, and the meta description. All content uses plain translation strings and React escaping. Keep German and English keys in parity.
+
+The static HTML starts in German for first paint. Robots `noindex, nofollow` is a preview setting, not a security control. Distinct public locale URLs and hreflang require a later production SEO decision.
+
+## Future integrations
+
+Isolate external requests from components in `services/` when needed. Treat CMS/API responses as untrusted, handle errors explicitly, and require server-side validation and access controls before connecting forms.

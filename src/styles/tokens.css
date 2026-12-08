@@ -1,0 +1,57 @@
+:root {
+  --color-primary: #222522;
+  --color-background: #f6f5f1;
+  --color-surface: #fff;
+  --color-concrete: #b2b2aa;
+  --color-accent: #a18b70;
+  --color-text: #222522;
+  --color-text-muted: #666a65;
+  --color-border: #ddded8;
+  --color-action-primary: #222522;
+  --color-action-primary-hover: #3a3e38;
+  --color-action-text: #6e5740;
+  --color-focus: #745a3e;
+  --color-disabled-background: #e9e9e4;
+  --color-disabled-text: #777b75;
+  --color-success: #2f6249;
+  --color-error: #9b3c34;
+
+  --font-family-base: 'Manrope', 'Segoe UI', Arial, sans-serif;
+  --font-size-display: clamp(2.75rem, 1.75rem + 4vw, 5.5rem);
+  --font-size-h1: clamp(2.25rem, 1.65rem + 2.4vw, 4rem);
+  --font-size-h2: clamp(1.875rem, 1.4rem + 1.8vw, 3rem);
+  --font-size-h3: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --font-size-h4: 1.375rem;
+  --font-size-h5: 1.125rem;
+  --font-size-h6: 1rem;
+  --font-size-body: 1rem;
+  --font-size-small: 0.875rem;
+  --font-size-caption: 0.75rem;
+  --font-size-label: 0.75rem;
+  --font-size-button: 0.9375rem;
+  --font-size-navigation: 0.9375rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --radius-small: 2px;
+  --border-width: 1px;
+  --focus-width: 3px;
+  --duration-short: 140ms;
+  --ease-standard: ease-out;
+  --content-max: 80rem;
+  --content-narrow: 52rem;
+  --gutter: clamp(1rem, 4vw, 4rem);
+  --section-space: clamp(3rem, 6vw, 6rem);
+  --header-offset: 5rem;
+}

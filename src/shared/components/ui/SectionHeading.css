@@ -1,0 +1,25 @@
+.section-heading {
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--space-10);
+}
+
+.section-heading__eyebrow {
+  margin: 0;
+  color: var(--color-action-text);
+  font-size: var(--font-size-label);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.section-heading :is(h1, h2, h3, h4, h5, h6),
+.section-heading__description {
+  margin: 0;
+}
+
+.section-heading__description {
+  max-width: 65ch;
+  color: var(--color-text-muted);
+}
