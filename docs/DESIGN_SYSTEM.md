@@ -58,13 +58,21 @@ Components in `src/shared/` must remain independent of business features and acc
 
 The sticky header has a white surface, restrained bottom rule, typographic temporary wordmark, spaced text links, compact language control, and a square contact action. Below 75rem the header shows a 44px menu toggle and a disclosure panel below the brand row. Links and language controls are hidden while the disclosure is closed. The menu closes on Escape, selection, or a switch to desktop width. Native fragment navigation uses `scroll-margin-top` to clear the header; smooth scrolling is disabled by the global reduced-motion rule.
 
-The homepage uses one H1 and short, visibly temporary sections for anchor verification. The footer uses the charcoal primary token with light text, a three-column layout that stacks on narrow screens, and native `<details>` for provisional legal notices. Both legal notices require actual content and review before release.
+The homepage uses one H1 and short, visibly temporary applications, projects, about, and contact sections for anchor verification. The footer uses the charcoal primary token with light text, a three-column layout that stacks on narrow screens, and native `<details>` for provisional legal notices. Both legal notices require actual content and review before release.
 
 ## Phase 04A hero
 
 The hero begins below the existing white sticky header without an extra band or overlay. A narrow uppercase introduction and large Manrope headline anchor the left side; supporting copy and two native-link actions align on the right at wider widths. The primary action uses the existing dark action colors and square geometry; the secondary action is a clearly underlined text link. Below 900px the text stacks, and below 600px the primary action fills the available line. The headline scales from 2.5rem on narrow screens to at most 5.5rem. No essential text overlays the photo.
 
 The wide courtyard image is a generated concept, visibly captioned in both languages. It illustrates concrete paving in an architectural outdoor setting; it is not a company project. The image uses an intrinsic 1600 × 900 ratio, fixed CSS aspect ratios, and `object-fit: cover` to reserve space and crop predictably. The mobile crop favors the paved foreground. Two local JPEG sizes are available; a client-approved photograph should replace them when supplied. A suitable replacement needs a visible, realistic paving surface, believable material details, usable wide and narrow crops, documented rights, and no watermarks. The [asset record](../src/assets/images/README.md) holds source and usage details.
+
+## Phase 04B products
+
+The products band follows the hero with a white reading surface, a split heading/disclosure area, and substantial space around photography. A large featured paving-stones entry precedes four supporting entries in a two-column grid; all entries stack at narrow widths. Fine rules and quiet numbering provide hierarchy without card borders or shadows. Photography is cropped with `object-fit: cover` while intrinsic dimensions reserve layout space. The images show five visually different material forms. Both the illustrative range and generated imagery are disclosed visibly, with a single square contact action at the section end. The concepts need client visual and publication-rights review before public release.
+
+## Phase 04C applications and quality
+
+Applications uses the warm page background to follow the white product catalogue. Six wide architectural settings form a balanced three-column gallery on desktop, two columns on tablet, and one column on narrow screens. Each image shows paving in spatial context rather than a material close-up; concise headings and descriptions sit below the image. The quality section follows as a charcoal typographic band with a strong headline and five separated benefit rows. Its visual order matches DOM order. White text on `#222522` is 15.49:1; light body text `#E0E4DC` is 12.02:1; the light eyebrow `#DFD3C3` is 10.51:1. The `#6B706B` separators are non-text rules at 3.06:1. The dark band gives the image-heavy homepage a deliberate pause without extra photography. Client imagery and copy approval remain outstanding.
 
 ## Accessibility and anti-patterns
 

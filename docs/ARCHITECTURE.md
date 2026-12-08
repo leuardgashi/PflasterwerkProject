@@ -8,8 +8,11 @@ Use simple React composition and explicit relative imports. App composes the pag
 - `src/layouts/MainLayout.jsx`: one main landmark, shared Header and Footer, and full-height flex shell.
 - `src/layouts/Header/`: skip link, sticky wordmark, desktop links, contact action, LanguageSwitcher, and local mobile disclosure state.
 - `src/layouts/Footer/`: navigation, contact link, copyright, and native legal preview disclosures.
-- `src/pages/home/`: composes HeroSection and five translated, temporary section targets.
+- `src/pages/home/`: composes HeroSection, ProductsSection, ApplicationsSection, QualitySection, and three translated, temporary section targets.
 - `src/features/hero/`: hero-specific markup, responsive styling, and local image imports; no shared component imports the feature.
+- `src/features/products/`: category data, image imports, presentation, and styles; copy remains in locale dictionaries.
+- `src/features/applications/`: static use-case records, local image imports, presentation, styles, and tests; copy remains in locale dictionaries.
+- `src/features/quality/`: static benefit keys, typographic section, styles, and tests; copy remains in locale dictionaries.
 - `src/assets/images/`: local responsive image variants and their source/use record.
 - `src/config/navigation.js`: stable IDs, fixed fragment URLs, and translation keys shared by header, page, and footer.
 - `src/config/site.js`: public brand and supported/default languages.
@@ -38,3 +41,11 @@ The static HTML starts in German for first paint. Robots `noindex, nofollow` is 
 ## Future integrations
 
 Isolate external requests from components in `services/` when needed. Treat CMS/API responses as untrusted, handle errors explicitly, and require server-side validation and access controls before connecting forms.
+
+## Phase 04B products
+
+The products section has one H2 and five H3 category headings. Its first category is featured; the remaining four form a two-column editorial grid on wider screens and stack on mobile. Category images use native `srcSet`/`sizes`, intrinsic dimensions, lazy loading, and translated descriptive alt text. Static records contain IDs, translation keys, local image references, and presentation metadata only. The single section action is a native `#contact` fragment link. No product detail routes, prices, stock data, or request handling exist.
+
+## Phase 04C applications and quality
+
+HomePage composes HeroSection, ProductsSection, ApplicationsSection, QualitySection, then the three remaining navigation placeholders. The navigation configuration remains unchanged; `quality` is a semantic section outside the primary navigation. Applications owns six use-case records containing stable IDs, translation keys, and local 640/1280px image references. Its rendering and gallery styling stay in the feature. Quality owns five benefit keys and a CSS-driven typographic list. Both features resolve all copy through the existing dictionaries and add no state, service, or dependency. Application images use native responsive selection and lazy loading; the one application action is the fixed `#contact` fragment.

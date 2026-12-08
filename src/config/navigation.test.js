@@ -14,8 +14,13 @@ describe('navigation configuration', () => {
       expect(labelKey).toBe(`navigation.${id}`)
       expect(de.navigation[id]).toBeTruthy()
       expect(en.navigation[id]).toBeTruthy()
-      expect(de.home.sections[id]).toBeTruthy()
-      expect(en.home.sections[id]).toBeTruthy()
+      if (id === 'products' || id === 'applications') {
+        expect(de[id].heading).toBeTruthy()
+        expect(en[id].heading).toBeTruthy()
+      } else {
+        expect(de.home.sections[id]).toBeTruthy()
+        expect(en.home.sections[id]).toBeTruthy()
+      }
     }
     expect(contactItem.id).toBe('contact')
   })

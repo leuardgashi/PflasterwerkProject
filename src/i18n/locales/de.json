@@ -36,10 +36,110 @@
     "imageAlt": "Illustrative Ansicht eines begrünten Innenhofs mit hellgrauen Betonpflastersteinen und moderner Architektur.",
     "imageCaption": "Konzeptvisualisierung · KI-generiert"
   },
+  "products": {
+    "eyebrow": "Produktwelt",
+    "heading": "Materialien für jeden Außenbereich.",
+    "description": "Entdecken Sie unterschiedliche Formen, Oberflächen und Gestaltungsmöglichkeiten für moderne Außenbereiche.",
+    "previewDisclosure": "Die dargestellten Produktkategorien dienen als Beispiele. Das endgültige Sortiment wird noch abgestimmt.",
+    "imageDisclosure": "Alle Produktbilder sind KI-generierte Konzeptvisualisierungen.",
+    "inquiryAction": "Beratung anfragen",
+    "categories": {
+      "pavingStones": {
+        "title": "Pflastersteine",
+        "description": "Vielseitige Gestaltungsmöglichkeiten für Einfahrten, Innenhöfe, Gehwege und weitere Außenbereiche.",
+        "imageAlt": "Rechteckige graue Betonpflastersteine in einem versetzten Verband."
+      },
+      "patioSlabs": {
+        "title": "Terrassenplatten",
+        "description": "Klare Formen und vielfältige Oberflächen für Terrassen, Gärten und moderne Außenräume.",
+        "imageAlt": "Großformatige Betonplatten auf einer modernen Terrasse."
+      },
+      "interlockingPavers": {
+        "title": "Verbundpflaster",
+        "description": "Aufeinander abgestimmte Pflasterelemente für funktionale Verkehrs- und Nutzflächen.",
+        "imageAlt": "Ineinandergreifende graue Betonpflastersteine auf einer befestigten Fläche."
+      },
+      "permeablePaving": {
+        "title": "Ökopflaster",
+        "description": "Pflasterlösungen, die bei geeignetem Aufbau die Versickerung von Niederschlagswasser unterstützen können.",
+        "imageAlt": "Offene Beton-Rasengittersteine mit Gras in den Zwischenräumen."
+      },
+      "kerbstones": {
+        "title": "Bordsteine",
+        "description": "Gestalterische und funktionale Abgrenzungen für Wege, Beete und befestigte Flächen.",
+        "imageAlt": "Erhöhte Betonbordsteine trennen einen gepflasterten Weg von einem Pflanzbeet."
+      }
+    }
+  },
+  "applications": {
+    "eyebrow": "Anwendungsbereiche",
+    "heading": "Räume mit Möglichkeiten.",
+    "description": "Von privaten Rückzugsorten bis hin zu funktionalen öffentlichen Flächen – unterschiedliche Pflasterlösungen eröffnen vielfältige Gestaltungsmöglichkeiten.",
+    "previewDisclosure": "Die dargestellten Anwendungen sind illustrative Beispiele. Die Eignung hängt vom Produkt, Standort und fachgerechten Aufbau ab.",
+    "imageDisclosure": "Alle Anwendungsbilder sind KI-generierte Konzeptvisualisierungen.",
+    "inquiryAction": "Projekt besprechen",
+    "categories": {
+      "driveways": {
+        "title": "Einfahrten",
+        "description": "Funktionale und ansprechende Gestaltung von Zufahrten und privaten Hofflächen.",
+        "imageAlt": "Gepflasterte Zufahrt zu einem modernen Wohnhaus mit Garage."
+      },
+      "patiosGardens": {
+        "title": "Terrassen & Gärten",
+        "description": "Gestaltungsmöglichkeiten für wohnliche Terrassen, Gartenwege und private Außenbereiche.",
+        "imageAlt": "Großformatige Betonplatten auf einer bepflanzten Terrasse mit Sitzgruppe."
+      },
+      "walkways": {
+        "title": "Gehwege",
+        "description": "Strukturierte Wegeführungen für private, gewerbliche und öffentliche Außenbereiche.",
+        "imageAlt": "Geschwungener Gehweg aus Betonpflaster zwischen Bäumen und Pflanzbeeten."
+      },
+      "parkingAreas": {
+        "title": "Parkplätze",
+        "description": "Pflasterflächen für private und gewerbliche Parkbereiche bei entsprechend ausgelegtem Unterbau.",
+        "imageAlt": "Leere, mit Betonsteinen gepflasterte Parkbuchten vor einem Bürogebäude."
+      },
+      "publicSpaces": {
+        "title": "Öffentliche Flächen",
+        "description": "Vielseitige Gestaltungsmöglichkeiten für Plätze, Fußgängerbereiche und städtische Freiräume.",
+        "imageAlt": "Gepflasterter Stadtplatz mit Bäumen, Sitzbank und angrenzenden Gebäuden."
+      },
+      "commercialIndustrial": {
+        "title": "Gewerbe & Industrie",
+        "description": "Funktionale Flächen für gewerbliche und industrielle Nutzungen, abgestimmt auf die jeweiligen Anforderungen.",
+        "imageAlt": "Betongepflasterte Hoffläche vor einem gewerblichen Gebäude mit Ladebereichen."
+      }
+    }
+  },
+  "quality": {
+    "eyebrow": "Qualität & Funktion",
+    "heading": "Gestaltung, die Bestand hat.",
+    "description": "Durchdachte Materialien und eine fachgerechte Planung bilden die Grundlage für funktionale und zeitlose Außenräume.",
+    "benefits": {
+      "durability": {
+        "title": "Langlebigkeit",
+        "description": "Geeignete Materialien und ein fachgerechter Aufbau können eine langfristige Nutzung unterstützen."
+      },
+      "designVersatility": {
+        "title": "Gestaltungsvielfalt",
+        "description": "Unterschiedliche Formen, Farben, Oberflächen und Verlegemuster ermöglichen vielfältige Gestaltungskonzepte."
+      },
+      "maintenance": {
+        "title": "Pflegeleichtigkeit",
+        "description": "Je nach Pflastersystem lassen sich einzelne Elemente bei Bedarf austauschen und Flächen gezielt instand halten."
+      },
+      "functionality": {
+        "title": "Funktionalität",
+        "description": "Die Auswahl geeigneter Pflasterelemente und Unterbaukonstruktionen ermöglicht eine Anpassung an unterschiedliche Nutzungsanforderungen."
+      },
+      "weatherResistance": {
+        "title": "Witterungsbeständigkeit",
+        "description": "Für die jeweiligen Einsatzbedingungen geeignete Produkte können auf wechselnde Witterungseinflüsse abgestimmt werden."
+      }
+    }
+  },
   "home": {
     "sections": {
-      "products": "Die Produktinformationen werden für die nächste Ausbaustufe vorbereitet.",
-      "applications": "Anwendungsbereiche werden hier nach inhaltlicher Abstimmung vorgestellt.",
       "projects": "Projektinhalte werden hier nach Freigabe ergänzt.",
       "about": "Angaben zum Unternehmen stehen noch aus und werden später ergänzt.",
       "contact": "Kontaktmöglichkeiten werden ergänzt, sobald die Angaben bestätigt sind."

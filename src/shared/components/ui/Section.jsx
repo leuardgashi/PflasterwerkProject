@@ -1,8 +1,8 @@
 import './Section.css'
 
-export function Section({ children, id, labelledBy }) {
+export function Section({ children, id, labelledBy, className = '' }) {
   return (
-    <section id={id} className="section" aria-labelledby={labelledBy}>
+    <section id={id} className={`section ${className}`.trim()} aria-labelledby={labelledBy}>
       {children}
     </section>
   )

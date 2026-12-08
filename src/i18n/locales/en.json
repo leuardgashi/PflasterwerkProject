@@ -36,10 +36,110 @@
     "imageAlt": "Illustrative view of a planted courtyard with light-gray concrete paving and contemporary architecture.",
     "imageCaption": "Concept visualization · AI-generated"
   },
+  "products": {
+    "eyebrow": "Product range",
+    "heading": "Materials for every outdoor space.",
+    "description": "Explore different forms, surfaces and design possibilities for contemporary outdoor spaces.",
+    "previewDisclosure": "The product categories shown are illustrative. The final range is subject to confirmation.",
+    "imageDisclosure": "All product images are AI-generated concept visualizations.",
+    "inquiryAction": "Request advice",
+    "categories": {
+      "pavingStones": {
+        "title": "Paving stones",
+        "description": "Versatile design possibilities for driveways, courtyards, walkways and other outdoor spaces.",
+        "imageAlt": "Rectangular gray concrete paving stones in a staggered pattern."
+      },
+      "patioSlabs": {
+        "title": "Patio slabs",
+        "description": "Clean forms and varied surfaces for patios, gardens and contemporary outdoor spaces.",
+        "imageAlt": "Large-format concrete slabs on a modern terrace."
+      },
+      "interlockingPavers": {
+        "title": "Interlocking pavers",
+        "description": "Interlocking paving elements for functional traffic areas and outdoor surfaces.",
+        "imageAlt": "Interlocking gray concrete pavers across a paved outdoor surface."
+      },
+      "permeablePaving": {
+        "title": "Permeable paving",
+        "description": "Paving solutions that can support rainwater infiltration when installed as part of a suitable pavement system.",
+        "imageAlt": "Open-cell concrete grid pavers with grass growing through the openings."
+      },
+      "kerbstones": {
+        "title": "Kerbstones",
+        "description": "Functional and architectural edging for pathways, planting areas and paved surfaces.",
+        "imageAlt": "Raised concrete kerbstones separate a paved path from a planted bed."
+      }
+    }
+  },
+  "applications": {
+    "eyebrow": "Applications",
+    "heading": "Spaces full of possibilities.",
+    "description": "From private retreats to functional public spaces, different paving solutions open up a wide range of design possibilities.",
+    "previewDisclosure": "The applications shown are illustrative examples. Suitability depends on the product, site and appropriate pavement construction.",
+    "imageDisclosure": "All application images are AI-generated concept visualizations.",
+    "inquiryAction": "Discuss your project",
+    "categories": {
+      "driveways": {
+        "title": "Driveways",
+        "description": "Functional and visually appealing surfaces for residential driveways and private courtyards.",
+        "imageAlt": "Paved driveway leading to a modern home and garage."
+      },
+      "patiosGardens": {
+        "title": "Patios & gardens",
+        "description": "Design possibilities for inviting patios, garden paths and private outdoor spaces.",
+        "imageAlt": "Large-format concrete slabs on a planted terrace with outdoor seating."
+      },
+      "walkways": {
+        "title": "Walkways",
+        "description": "Structured pedestrian routes for residential, commercial and public outdoor areas.",
+        "imageAlt": "Curved concrete-paved walkway between trees and planted beds."
+      },
+      "parkingAreas": {
+        "title": "Parking areas",
+        "description": "Paved surfaces for residential and commercial parking areas with an appropriately designed pavement structure.",
+        "imageAlt": "Empty concrete-paved parking bays in front of an office building."
+      },
+      "publicSpaces": {
+        "title": "Public spaces",
+        "description": "Versatile design possibilities for squares, pedestrian areas and urban outdoor spaces.",
+        "imageAlt": "Paved town square with trees, a bench and surrounding buildings."
+      },
+      "commercialIndustrial": {
+        "title": "Commercial & industrial",
+        "description": "Functional surfaces for commercial and industrial uses, designed around the relevant requirements.",
+        "imageAlt": "Concrete-paved courtyard outside a commercial building with loading bays."
+      }
+    }
+  },
+  "quality": {
+    "eyebrow": "Quality & functionality",
+    "heading": "Design that stands the test of time.",
+    "description": "Thoughtfully selected materials and appropriate planning form the foundation of functional and timeless outdoor spaces.",
+    "benefits": {
+      "durability": {
+        "title": "Durability",
+        "description": "Suitable materials and an appropriately constructed pavement can support long-term use."
+      },
+      "designVersatility": {
+        "title": "Design versatility",
+        "description": "Different shapes, colors, finishes and laying patterns support a wide range of design concepts."
+      },
+      "maintenance": {
+        "title": "Ease of maintenance",
+        "description": "Depending on the paving system, individual elements can be replaced and local areas maintained when necessary."
+      },
+      "functionality": {
+        "title": "Functionality",
+        "description": "Suitable paving elements and pavement structures can be selected for different usage requirements."
+      },
+      "weatherResistance": {
+        "title": "Weather resistance",
+        "description": "Products appropriate for the intended conditions can be selected to address varying weather exposure."
+      }
+    }
+  },
   "home": {
     "sections": {
-      "products": "Product information is being prepared for a later phase.",
-      "applications": "Application areas will be presented here after the content is agreed.",
       "projects": "Project content will be added here after approval.",
       "about": "Company information is pending and will be added later.",
       "contact": "Contact options will be added once the details are confirmed."
