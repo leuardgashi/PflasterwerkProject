@@ -1,27 +1,104 @@
-.site-footer { padding-block: var(--space-16) var(--space-6); background: var(--color-primary); color: var(--color-surface); }
-.site-footer__grid { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); gap: var(--space-12); padding-bottom: var(--space-16); }
-.site-footer__brand { color: inherit; font-size: 1.25rem; font-weight: 800; letter-spacing: 0.065em; text-decoration: none; }
-.site-footer__description { max-width: 30ch; margin-top: var(--space-5); color: #d3d5d0; }
-.site-footer__heading { margin-bottom: var(--space-5); color: #d3d5d0; font-size: var(--font-size-small); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.site-footer ul { margin: 0; padding: 0; list-style: none; }
-.site-footer li + li { margin-top: var(--space-3); }
-.site-footer a { color: inherit; text-underline-offset: 0.25em; }
-.site-footer__bottom { display: flex; align-items: start; justify-content: space-between; gap: var(--space-6); padding-top: var(--space-6); border-top: var(--border-width) solid #636761; font-size: var(--font-size-small); }
-.site-footer__bottom > p { margin: 0; color: #d3d5d0; }
-.site-footer__legal { display: flex; align-items: start; gap: var(--space-6); }
-.site-footer__legal details { max-width: 26rem; }
-.site-footer__legal summary { min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 0.25em; }
-.site-footer__legal details p { margin-top: var(--space-2); color: #d3d5d0; }
+.site-footer {
+  padding-block: var(--space-16) var(--space-6);
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+  padding-bottom: var(--space-16);
+}
+.site-footer__brand {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.065em;
+  text-decoration: none;
+}
+.site-footer__description {
+  max-width: 30ch;
+  margin-top: var(--space-5);
+  color: #d3d5d0;
+}
+.site-footer__heading {
+  margin-bottom: var(--space-5);
+  color: #d3d5d0;
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-footer li + li {
+  margin-top: var(--space-3);
+}
+.site-footer a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+.site-footer__bottom {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding-top: var(--space-6);
+  border-top: var(--border-width) solid #636761;
+  font-size: var(--font-size-small);
+}
+.site-footer__bottom > p {
+  margin: 0;
+  color: #d3d5d0;
+}
+.site-footer__legal {
+  display: flex;
+  align-items: start;
+  gap: var(--space-6);
+}
+.site-footer__legal details {
+  max-width: 26rem;
+}
+.site-footer__legal summary {
+  min-height: 44px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.site-footer__legal details p {
+  margin-top: var(--space-2);
+  color: #d3d5d0;
+}
 
 @media (max-width: 767px) {
-  .site-footer { padding-top: var(--space-12); }
-  .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8); padding-bottom: var(--space-12); }
-  .site-footer__grid > :first-child { grid-column: 1 / -1; }
-  .site-footer__bottom { flex-direction: column; }
-  .site-footer__legal { flex-wrap: wrap; gap: var(--space-3) var(--space-6); }
+  .site-footer {
+    padding-top: var(--space-12);
+  }
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+    padding-bottom: var(--space-12);
+  }
+  .site-footer__grid > :first-child {
+    grid-column: 1 / -1;
+  }
+  .site-footer__bottom {
+    flex-direction: column;
+  }
+  .site-footer__legal {
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-6);
+  }
 }
 
 @media (max-width: 359px) {
-  .site-footer__grid { grid-template-columns: 1fr; }
-  .site-footer__grid > :first-child { grid-column: auto; }
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+  }
+  .site-footer__grid > :first-child {
+    grid-column: auto;
+  }
 }

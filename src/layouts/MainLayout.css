@@ -5,7 +5,10 @@
   flex-direction: column;
 }
 
-.site-main { flex: 1; min-width: 0; }
+.site-main {
+  flex: 1;
+  min-width: 0;
+}
 
 .skip-link {
   position: fixed;
@@ -19,7 +22,11 @@
   font-weight: 700;
 }
 
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus {
+  transform: translateY(0);
+}
 
 #main-content,
-.section[id] { scroll-margin-top: calc(var(--header-offset) + var(--space-4)); }
+.section[id] {
+  scroll-margin-top: calc(var(--header-offset) + var(--space-4));
+}

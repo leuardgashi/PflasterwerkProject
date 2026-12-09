@@ -16,7 +16,7 @@
     "primaryLabel": "Primary navigation",
     "products": "Products",
     "applications": "Applications",
-    "projects": "Projects",
+    "projects": "Inspiration",
     "about": "About us",
     "contact": "Contact"
   },
@@ -30,7 +30,7 @@
   "hero": {
     "eyebrow": "Great spaces start from the ground up.",
     "headline": "Paving the spaces that matter.",
-    "description": "High-quality paving solutions for residential, commercial and public outdoor spaces.",
+    "description": "Concrete pavers and slabs as design elements for paths, patios and other outdoor spaces.",
     "primaryCta": "Explore products",
     "secondaryCta": "Get in touch",
     "imageAlt": "Illustrative view of a planted courtyard with light-gray concrete paving and contemporary architecture.",
@@ -73,8 +73,8 @@
   },
   "applications": {
     "eyebrow": "Applications",
-    "heading": "Spaces full of possibilities.",
-    "description": "From private retreats to functional public spaces, different paving solutions open up a wide range of design possibilities.",
+    "heading": "Paving in practice.",
+    "description": "Driveways, paths, patios and public spaces each call for a different approach to surface design and construction.",
     "previewDisclosure": "The applications shown are illustrative examples. Suitability depends on the product, site and appropriate pavement construction.",
     "imageDisclosure": "All application images are AI-generated concept visualizations.",
     "inquiryAction": "Discuss your project",
@@ -138,11 +138,87 @@
       }
     }
   },
-  "home": {
-    "sections": {
-      "projects": "Project content will be added here after approval.",
-      "about": "Company information is pending and will be added later.",
-      "contact": "Contact options will be added once the details are confirmed."
+  "projects": {
+    "eyebrow": "Inspiration",
+    "heading": "Ideas for distinctive outdoor spaces.",
+    "description": "Discover how materials, forms and architecture can work together in harmony.",
+    "previewDisclosure": "The concepts shown are provided for inspiration and do not represent completed company projects.",
+    "imageDisclosure": "All images in this gallery are AI-generated concept visualizations.",
+    "concepts": {
+      "modernResidential": {
+        "title": "Contemporary residential architecture",
+        "description": "Clean lines, coordinated materials and generous outdoor spaces.",
+        "imageAlt": "Modern residential courtyard with extensive concrete paving, trees and restrained architecture."
+      },
+      "timelessGarden": {
+        "title": "Timeless garden design",
+        "description": "A harmonious balance between paved surfaces and natural elements.",
+        "imageAlt": "Concrete-paved garden path among flowering plants leading to a small seating area beside a home."
+      },
+      "urbanOutdoor": {
+        "title": "Urban outdoor spaces",
+        "description": "Structured and versatile outdoor areas within an urban setting.",
+        "imageAlt": "Broad paved pedestrian space with trees in front of contemporary architecture."
+      },
+      "outdoorLiving": {
+        "title": "Outdoor living",
+        "description": "Materials and surfaces that form the foundation of inviting outdoor living spaces.",
+        "imageAlt": "Terrace with large concrete slabs, timber furniture and planting beside a home."
+      }
+    }
+  },
+  "company": {
+    "eyebrow": "About {{brand}}",
+    "heading": "Material. Function. Design.",
+    "paragraphs": {
+      "first": "Outdoor spaces are more than paved surfaces. They connect architecture, everyday life and their surroundings.",
+      "second": "The right choice of materials, finishes and laying patterns provides the foundation for thoughtful design."
+    },
+    "previewDisclosure": "This presentation is a concept preview. The company profile will be completed when verified information is available."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Let's discuss your project.",
+    "description": "Tell us about your ideas and the outdoor space you are planning.",
+    "formHeading": "Your inquiry",
+    "previewNotice": "This is a preview form. Please use fictional test information only. Your entries are not transmitted or persistently stored.",
+    "previewResult": "Your information is valid. No inquiry has been sent in this preview.",
+    "submit": "Validate inquiry",
+    "required": "(required)",
+    "optional": "(optional)",
+    "projectTypeEmpty": "Please select (optional)",
+    "fields": {
+      "name": "Name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "projectType": "Project type",
+      "message": "Message"
+    },
+    "projectTypes": {
+      "driveway": "Driveway",
+      "patio-garden": "Patio or garden",
+      "walkway": "Walkway",
+      "parking": "Parking area",
+      "public-space": "Public space",
+      "commercial-industrial": "Commercial or industrial",
+      "other": "Other"
+    },
+    "validation": {
+      "summary": "Please check the marked fields.",
+      "required": "Please complete this field.",
+      "invalidType": "Please enter a valid value.",
+      "invalidCharacters": "Please remove invalid control characters.",
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidPhone": "Please check the phone number format.",
+      "invalidProjectType": "Please select a valid project type.",
+      "minLength": "At least {{min}} characters are required.",
+      "maxLength": "No more than {{max}} characters are allowed."
+    },
+    "details": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "openingHours": "Opening hours"
     }
   },
   "footer": {

@@ -8,12 +8,29 @@
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   gap: clamp(var(--space-12), 7vw, var(--space-24));
 }
-.quality .section-heading { align-content: start; margin: 0; }
-.quality .section-heading__eyebrow { color: #dfd3c3; }
-.quality .section-heading h2 { max-width: 12ch; font-size: clamp(2.5rem, 4vw, 4.5rem); line-height: 1.1; }
-.quality .section-heading__description { max-width: 45ch; color: #e0e4dc; font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem); }
+.quality .section-heading {
+  align-content: start;
+  margin: 0;
+}
+.quality .section-heading__eyebrow {
+  color: #dfd3c3;
+}
+.quality .section-heading h2 {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  line-height: 1.1;
+}
+.quality .section-heading__description {
+  max-width: 45ch;
+  color: #e0e4dc;
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem);
+}
 
-.quality__benefits { margin: 0; padding: 0; list-style: none; }
+.quality__benefits {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 .quality__benefits li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -21,7 +38,9 @@
   padding: var(--space-6) 0;
   border-top: var(--border-width) solid #6b706b;
 }
-.quality__benefits li:last-child { border-bottom: var(--border-width) solid #6b706b; }
+.quality__benefits li:last-child {
+  border-bottom: var(--border-width) solid #6b706b;
+}
 .quality__benefits h3 {
   display: flex;
   align-items: baseline;
@@ -38,12 +57,23 @@
   font-weight: 800;
   letter-spacing: 0.12em;
 }
-.quality__benefits p { margin: 0; color: #e0e4dc; }
+.quality__benefits p {
+  margin: 0;
+  color: #e0e4dc;
+}
 
 @media (max-width: 1099px) {
-  .quality__layout { grid-template-columns: minmax(0, 1fr); gap: var(--space-12); }
-  .quality .section-heading h2 { max-width: 20ch; }
+  .quality__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-12);
+  }
+  .quality .section-heading h2 {
+    max-width: 20ch;
+  }
 }
 @media (max-width: 599px) {
-  .quality__benefits li { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+  .quality__benefits li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
 }

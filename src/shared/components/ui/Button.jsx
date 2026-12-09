@@ -1,12 +1,12 @@
-import './Button.css'
+import "./Button.css";
 
 export function Button({
   children,
   icon,
-  variant = 'primary',
-  size = 'standard',
+  variant = "primary",
+  size = "standard",
   disabled = false,
-  type = 'button',
+  type = "button",
   onClick,
   ariaLabel,
 }) {
@@ -18,8 +18,12 @@ export function Button({
       onClick={onClick}
       aria-label={ariaLabel}
     >
-      {icon && <span className="button__icon" aria-hidden="true">{icon}</span>}
+      {icon && (
+        <span className="button__icon" aria-hidden="true">
+          {icon}
+        </span>
+      )}
       <span>{children}</span>
     </button>
-  )
+  );
 }

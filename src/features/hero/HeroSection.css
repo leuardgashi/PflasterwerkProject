@@ -24,7 +24,7 @@
 }
 
 .hero__eyebrow::before {
-  content: '';
+  content: "";
   flex: none;
   width: var(--space-10);
   border-top: 2px solid var(--color-accent);
@@ -39,7 +39,9 @@
   line-height: 1.06;
 }
 
-.hero__support { padding-bottom: var(--space-2); }
+.hero__support {
+  padding-bottom: var(--space-2);
+}
 
 .hero__description {
   max-width: 38ch;
@@ -75,7 +77,9 @@
   color: var(--color-surface);
 }
 
-.hero__action--primary:hover { background: var(--color-action-primary-hover); }
+.hero__action--primary:hover {
+  background: var(--color-action-primary-hover);
+}
 
 .hero__action--secondary {
   padding-inline: var(--space-3);
@@ -84,7 +88,9 @@
   text-underline-offset: 0.3em;
 }
 
-.hero__figure { margin: 0; }
+.hero__figure {
+  margin: 0;
+}
 
 .hero__image {
   width: 100%;
@@ -108,18 +114,42 @@
     gap: var(--space-8);
   }
 
-  .hero h1 { max-width: 15ch; }
-  .hero__description { max-width: 60ch; }
-  .hero__image { aspect-ratio: 3 / 2; }
+  .hero h1 {
+    max-width: 15ch;
+  }
+  .hero__description {
+    max-width: 60ch;
+  }
+  .hero__image {
+    aspect-ratio: 3 / 2;
+  }
 }
 
 @media (max-width: 599px) {
-  .hero { padding-top: var(--space-8); }
-  .hero__content { gap: var(--space-6); padding-bottom: var(--space-8); }
-  .hero__eyebrow { margin-bottom: var(--space-5); }
-  .hero h1 { font-size: clamp(2.5rem, 9.6vw, 3.5rem); }
-  .hero__description { margin-bottom: var(--space-5); }
-  .hero__actions { align-items: stretch; }
-  .hero__action--primary { flex: 1 1 100%; }
-  .hero__image { aspect-ratio: 1.12 / 1; object-position: 42% center; }
+  .hero {
+    padding-top: var(--space-8);
+  }
+  .hero__content {
+    gap: var(--space-6);
+    padding-bottom: var(--space-8);
+  }
+  .hero__eyebrow {
+    margin-bottom: var(--space-5);
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 9.6vw, 3.5rem);
+  }
+  .hero__description {
+    margin-bottom: var(--space-5);
+  }
+  .hero__actions {
+    align-items: stretch;
+  }
+  .hero__action--primary {
+    flex: 1 1 100%;
+  }
+  .hero__image {
+    aspect-ratio: 1.12 / 1;
+    object-position: 42% center;
+  }
 }

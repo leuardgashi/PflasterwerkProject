@@ -1,0 +1,53 @@
+.company {
+  background: var(--color-background);
+}
+.company__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(var(--space-8), 7vw, var(--space-24));
+  align-items: start;
+}
+.company .section-heading {
+  margin: 0;
+}
+.company .section-heading h2 {
+  max-width: 11ch;
+  font-size: clamp(2.65rem, 4.5vw, 5rem);
+  line-height: 1.08;
+}
+.company__body {
+  max-width: 52ch;
+  padding-top: var(--space-12);
+}
+.company__body p {
+  font-size: clamp(1.05rem, 0.95rem + 0.35vw, 1.25rem);
+  line-height: 1.65;
+}
+.company__body .company__lead {
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.8rem);
+  font-weight: 600;
+  line-height: 1.45;
+}
+.company__preview {
+  max-width: 65ch;
+  margin: var(--space-20) 0 0;
+  padding-top: var(--space-5);
+  border-top: var(--border-width) solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}
+@media (max-width: 899px) {
+  .company__layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+  .company .section-heading h2 {
+    max-width: 18ch;
+  }
+  .company__body {
+    padding-top: 0;
+  }
+  .company__preview {
+    margin-top: var(--space-12);
+  }
+}

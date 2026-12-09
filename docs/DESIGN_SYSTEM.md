@@ -58,7 +58,7 @@ Components in `src/shared/` must remain independent of business features and acc
 
 The sticky header has a white surface, restrained bottom rule, typographic temporary wordmark, spaced text links, compact language control, and a square contact action. Below 75rem the header shows a 44px menu toggle and a disclosure panel below the brand row. Links and language controls are hidden while the disclosure is closed. The menu closes on Escape, selection, or a switch to desktop width. Native fragment navigation uses `scroll-margin-top` to clear the header; smooth scrolling is disabled by the global reduced-motion rule.
 
-The homepage uses one H1 and short, visibly temporary applications, projects, about, and contact sections for anchor verification. The footer uses the charcoal primary token with light text, a three-column layout that stacks on narrow screens, and native `<details>` for provisional legal notices. Both legal notices require actual content and review before release.
+The early homepage used one H1 and temporary section targets for anchor verification. Subsequent phases replaced them with dedicated features. The footer uses the charcoal primary token with light text, a three-column layout that stacks on narrow screens, and native `<details>` for provisional legal notices. Both legal notices require actual content and review before release.
 
 ## Phase 04A hero
 
@@ -74,8 +74,22 @@ The products band follows the hero with a white reading surface, a split heading
 
 Applications uses the warm page background to follow the white product catalogue. Six wide architectural settings form a balanced three-column gallery on desktop, two columns on tablet, and one column on narrow screens. Each image shows paving in spatial context rather than a material close-up; concise headings and descriptions sit below the image. The quality section follows as a charcoal typographic band with a strong headline and five separated benefit rows. Its visual order matches DOM order. White text on `#222522` is 15.49:1; light body text `#E0E4DC` is 12.02:1; the light eyebrow `#DFD3C3` is 10.51:1. The `#6B706B` separators are non-text rules at 3.06:1. The dark band gives the image-heavy homepage a deliberate pause without extra photography. Client imagery and copy approval remain outstanding.
 
+## Phase 05A inspiration and company
+
+The white Inspiration section follows the charcoal quality band. Its editorial rhythm uses one wide lead photograph, two balanced supporting concepts, and a wide closing photograph. Caption rules and small indexes give orientation without cards, shadows, overlays, or essential hover content. The subjects move from residential courtyard to planted garden, urban paving, and terrace, with paving visible in every image. At tablet widths the wide items place captions below; below 700px all concepts stack in reading order. Fixed aspect ratios and native image dimensions reserve space. The explicit concept and AI-image disclosures stay beside the introduction. The gallery is static: enlargement would add focus and modal complexity without improving the present content.
+
+The company section returns to the warm background and relies on an asymmetrical headline and two text paragraphs instead of another photograph or benefit grid. Its preview notice has a quiet top rule. No extra contact action was added because the header and previous sections already point to `#contact`. The sequence from image-led gallery to typography-led company introduction provides a calmer lead-in to contact. Final typography, imagery, and business copy await client review.
+
+## Phase 05B contact
+
+The white contact section forms a clear conclusion before the dark footer. On desktop, a large introductory heading sits beside a compact form; below 900px they stack. Form fields use visible labels with explicit required or optional text, restrained warm surfaces, square corners, and a 50px minimum control height. At narrow widths, paired fields and the submit area stack. The privacy preview notice appears before the inputs. Error text accompanies a stronger border and an accessible association, so color is not the only signal. The first invalid field receives focus after an invalid attempt. The valid preview status remains beside the button and never claims transmission. Existing global focus outlines and reduced-motion rules apply; no animation or extra imagery was added.
+
+## Phase 06 refinements
+
+Applications uses image-led, unnumbered captions to distinguish use cases from the numbered product catalogue and inspiration gallery. Its two-column layout now begins at 600px, reducing the long single-column sequence at 640px; the responsive `sizes` hint follows that breakpoint. On narrower screens, the gallery gap uses `--space-8` to keep the six examples readable with less empty scrolling. The Applications contact link is underlined text with a 48px target, making it secondary to the product catalogue's solid action. The hero and Applications descriptions are more specific in both languages. Existing colors, typography tokens, image assets, global section spacing, header breakpoint, form controls, and focus treatment remain appropriate after review. See [the UX review](UX_REVIEW.md) for viewport evidence and outstanding zoom verification.
+
 ## Accessibility and anti-patterns
 
 Target WCAG 2.2 AA for implemented UI. Keep semantic landmarks/headings, 44px or larger button targets, visible keyboard focus, adequate text contrast, native disabled behavior, updated document language, and reduced-motion handling. Verify with keyboard and at narrow widths whenever a component changes. The current preview is a foundation, not a whole-site WCAG certification.
 
-Avoid gradients, glass effects, heavy shadows, neon accents, rounded card grids, decorative floating shapes, flag icons for language, motion without purpose, and unnecessary icon libraries. The lower section copy is only a layout preview.
+Avoid gradients, glass effects, heavy shadows, neon accents, rounded card grids, decorative floating shapes, flag icons for language, motion without purpose, and unnecessary icon libraries. The company copy and contact form remain a provisional concept, not an approved public service.

@@ -16,7 +16,7 @@
     "primaryLabel": "Hauptnavigation",
     "products": "Produkte",
     "applications": "Anwendungen",
-    "projects": "Projekte",
+    "projects": "Inspiration",
     "about": "Über uns",
     "contact": "Kontakt"
   },
@@ -30,7 +30,7 @@
   "hero": {
     "eyebrow": "Gestaltung beginnt am Boden.",
     "headline": "Steine, die Räume gestalten.",
-    "description": "Hochwertige Pflasterlösungen für private, gewerbliche und öffentliche Außenbereiche.",
+    "description": "Betonpflaster und Platten als Gestaltungselemente für Wege, Terrassen und weitere Außenflächen.",
     "primaryCta": "Produkte entdecken",
     "secondaryCta": "Kontakt aufnehmen",
     "imageAlt": "Illustrative Ansicht eines begrünten Innenhofs mit hellgrauen Betonpflastersteinen und moderner Architektur.",
@@ -73,8 +73,8 @@
   },
   "applications": {
     "eyebrow": "Anwendungsbereiche",
-    "heading": "Räume mit Möglichkeiten.",
-    "description": "Von privaten Rückzugsorten bis hin zu funktionalen öffentlichen Flächen – unterschiedliche Pflasterlösungen eröffnen vielfältige Gestaltungsmöglichkeiten.",
+    "heading": "Pflaster im Einsatz.",
+    "description": "Einfahrten, Wege, Terrassen und öffentliche Flächen stellen unterschiedliche Anforderungen an Gestaltung und Aufbau.",
     "previewDisclosure": "Die dargestellten Anwendungen sind illustrative Beispiele. Die Eignung hängt vom Produkt, Standort und fachgerechten Aufbau ab.",
     "imageDisclosure": "Alle Anwendungsbilder sind KI-generierte Konzeptvisualisierungen.",
     "inquiryAction": "Projekt besprechen",
@@ -138,11 +138,87 @@
       }
     }
   },
-  "home": {
-    "sections": {
-      "projects": "Projektinhalte werden hier nach Freigabe ergänzt.",
-      "about": "Angaben zum Unternehmen stehen noch aus und werden später ergänzt.",
-      "contact": "Kontaktmöglichkeiten werden ergänzt, sobald die Angaben bestätigt sind."
+  "projects": {
+    "eyebrow": "Inspiration",
+    "heading": "Ideen für besondere Außenräume.",
+    "description": "Entdecken Sie, wie Materialien, Formen und Architektur harmonisch zusammenwirken können.",
+    "previewDisclosure": "Die dargestellten Gestaltungskonzepte dienen der Inspiration und zeigen keine realisierten Referenzprojekte des Unternehmens.",
+    "imageDisclosure": "Alle Bilder in dieser Galerie sind KI-generierte Konzeptvisualisierungen.",
+    "concepts": {
+      "modernResidential": {
+        "title": "Moderne Wohnarchitektur",
+        "description": "Klare Linien, abgestimmte Materialien und großzügige Außenflächen.",
+        "imageAlt": "Moderner Wohnhof mit großflächiger Betonpflasterung, Bäumen und zurückhaltender Architektur."
+      },
+      "timelessGarden": {
+        "title": "Zeitlose Gartengestaltung",
+        "description": "Ein harmonisches Zusammenspiel von befestigten Flächen und natürlichen Elementen.",
+        "imageAlt": "Betongepflasterter Gartenweg zwischen Stauden und einer kleinen Sitzfläche am Wohnhaus."
+      },
+      "urbanOutdoor": {
+        "title": "Urbane Freiräume",
+        "description": "Strukturierte und vielseitig nutzbare Außenbereiche im urbanen Umfeld.",
+        "imageAlt": "Weitläufiger gepflasterter Fußgängerbereich mit Bäumen vor zeitgenössischer Architektur."
+      },
+      "outdoorLiving": {
+        "title": "Wohnen im Freien",
+        "description": "Materialien und Oberflächen als Grundlage für einladende Aufenthaltsbereiche.",
+        "imageAlt": "Terrasse aus großen Betonplatten mit Holzmöbeln und Bepflanzung neben einem Wohnhaus."
+      }
+    }
+  },
+  "company": {
+    "eyebrow": "Über {{brand}}",
+    "heading": "Material. Funktion. Gestaltung.",
+    "paragraphs": {
+      "first": "Außenräume sind mehr als befestigte Flächen. Sie verbinden Architektur, Alltag und Umgebung.",
+      "second": "Die richtige Auswahl von Materialien, Oberflächen und Verlegemustern schafft die Grundlage für eine durchdachte Gestaltung."
+    },
+    "previewDisclosure": "Diese Darstellung ist eine Konzeptvorschau. Das Unternehmensprofil wird ergänzt, sobald bestätigte Informationen vorliegen."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "heading": "Lassen Sie uns Ihr Projekt besprechen.",
+    "description": "Erzählen Sie uns von Ihren Ideen und Ihrem geplanten Außenbereich.",
+    "formHeading": "Ihre Anfrage",
+    "previewNotice": "Dies ist ein Vorschauformular. Bitte verwenden Sie ausschließlich fiktive Testdaten. Ihre Eingaben werden nicht übermittelt oder dauerhaft gespeichert.",
+    "previewResult": "Ihre Eingaben sind gültig. In dieser Vorschau wurde keine Anfrage gesendet.",
+    "submit": "Anfrage prüfen",
+    "required": "(Pflichtfeld)",
+    "optional": "(optional)",
+    "projectTypeEmpty": "Bitte wählen (optional)",
+    "fields": {
+      "name": "Name",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "projectType": "Projekttyp",
+      "message": "Nachricht"
+    },
+    "projectTypes": {
+      "driveway": "Einfahrt",
+      "patio-garden": "Terrasse oder Garten",
+      "walkway": "Gehweg",
+      "parking": "Parkfläche",
+      "public-space": "Öffentlicher Raum",
+      "commercial-industrial": "Gewerbe oder Industrie",
+      "other": "Sonstiges"
+    },
+    "validation": {
+      "summary": "Bitte prüfen Sie die markierten Felder.",
+      "required": "Bitte füllen Sie dieses Feld aus.",
+      "invalidType": "Bitte geben Sie einen gültigen Wert ein.",
+      "invalidCharacters": "Bitte entfernen Sie ungültige Steuerzeichen.",
+      "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "invalidPhone": "Bitte prüfen Sie das Format der Telefonnummer.",
+      "invalidProjectType": "Bitte wählen Sie einen gültigen Projekttyp.",
+      "minLength": "Mindestens {{min}} Zeichen erforderlich.",
+      "maxLength": "Höchstens {{max}} Zeichen erlaubt."
+    },
+    "details": {
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "address": "Adresse",
+      "openingHours": "Öffnungszeiten"
     }
   },
   "footer": {
